@@ -40,16 +40,14 @@ public abstract class ModBadgeRendererMixin {
             GuiGraphicsExtractor graphics,
             FormattedCharSequence text,
             int outlineColor,
-            int fillColor,
-            int mouseX,
-            int mouseY
+            int fillColor
     );
 
     @Inject(
             method = "draw",
             at = @At("TAIL")
     )
-    private void afterDraw(GuiGraphicsExtractor graphics, int mouseX, int mouseY, CallbackInfo ci) {
+    private void afterDraw(GuiGraphicsExtractor graphics, CallbackInfo ci) {
         if (options().showBadges) {
             if (ModListMemory.pinnedBadgeText != null
                     && options().pinnedMods.contains(mod.getId())) {
@@ -57,9 +55,7 @@ public abstract class ModBadgeRendererMixin {
                         graphics,
                         ModListMemory.pinnedBadgeText,
                         ModListMemory.PINNED_BADGE_OUTLINE,
-                        ModListMemory.PINNED_BADGE_FILL,
-                        mouseX,
-                        mouseY
+                        ModListMemory.PINNED_BADGE_FILL
                 );
             } else if (ModListMemory.recentBadgeText != null
                     && options().recentMods.contains(mod.getId())) {
@@ -67,9 +63,7 @@ public abstract class ModBadgeRendererMixin {
                         graphics,
                         ModListMemory.recentBadgeText,
                         ModListMemory.RECENT_BADGE_OUTLINE,
-                        ModListMemory.RECENT_BADGE_FILL,
-                        mouseX,
-                        mouseY
+                        ModListMemory.RECENT_BADGE_FILL
                 );
             }
         }
