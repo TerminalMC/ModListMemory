@@ -48,6 +48,8 @@ ___
 
 ## Unreleased
 
+## 1.103.1 [2026-12-14]
+
 - Updated dependencies.
 
 ## 1.103.0 [2026-09-12]
