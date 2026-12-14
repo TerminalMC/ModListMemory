@@ -48,6 +48,8 @@ ___
 
 ## Unreleased
 
+- Updated dependencies.
+
 ## 1.103.0 [2026-09-12]
 
 - Updated to mc26.2.
