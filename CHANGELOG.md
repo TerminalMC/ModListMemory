@@ -48,6 +48,8 @@ ___
 
 ## Unreleased
 
+- Updated to mc26.3.
+
 ## 1.104.0-beta.1 [2026-09-12]
 
 - Updated to mc26.3-rc-2.

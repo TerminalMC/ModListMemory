@@ -37,7 +37,7 @@ public abstract class ModBadgeRendererMixin {
 
     @Shadow
     public abstract void drawBadge(
-            GuiGraphicsExtractor GuiGraphicsExtractor,
+            GuiGraphicsExtractor graphics,
             FormattedCharSequence charSequence,
             int outlineColor,
             int fillColor,
@@ -53,15 +53,19 @@ public abstract class ModBadgeRendererMixin {
             if (ModListMemory.pinnedBadgeText != null
                     && options().pinnedMods.contains(mod.getId())) {
                 drawBadge(
-                        graphics, ModListMemory.pinnedBadgeText,
-                        ModListMemory.PINNED_BADGE_OUTLINE, ModListMemory.PINNED_BADGE_FILL,
+                        graphics,
+                        ModListMemory.pinnedBadgeText,
+                        ModListMemory.PINNED_BADGE_OUTLINE,
+                        ModListMemory.PINNED_BADGE_FILL,
                         ModListMemory.BADGE_TEXT
                 );
             } else if (ModListMemory.recentBadgeText != null
                     && options().recentMods.contains(mod.getId())) {
                 drawBadge(
-                        graphics, ModListMemory.recentBadgeText,
-                        ModListMemory.RECENT_BADGE_OUTLINE, ModListMemory.RECENT_BADGE_FILL,
+                        graphics,
+                        ModListMemory.recentBadgeText,
+                        ModListMemory.RECENT_BADGE_OUTLINE,
+                        ModListMemory.RECENT_BADGE_FILL,
                         ModListMemory.BADGE_TEXT
                 );
             }
