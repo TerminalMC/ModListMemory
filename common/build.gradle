@@ -2,7 +2,7 @@ import util.PropUtil
 
 plugins {
     id("multiloader-common")
-    id("fabric-loom")
+    id("net.fabricmc.fabric-loom-remap")
 }
 
 // Configure common dependencies
