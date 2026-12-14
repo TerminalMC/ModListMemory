@@ -48,6 +48,8 @@ ___
 
 ## Unreleased
 
+- Updated dependencies.
+
 ## 1.102.0 [2026-09-12]
 
 - Reset versioning scheme.
